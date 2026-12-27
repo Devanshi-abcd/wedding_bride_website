@@ -4,6 +4,7 @@ import Opening from './components/opening/Opening.jsx';
 import Nav from './components/ui/Nav.jsx';
 import { ArchClip } from './components/ui/Ornaments.jsx';
 import Hero from './components/sections/Hero.jsx';
+import Countdown from './components/sections/Countdown.jsx';
 import Families from './components/sections/Families.jsx';
 import Celebrations from './components/sections/Celebrations.jsx';
 import Gallery from './components/sections/Gallery.jsx';
@@ -31,6 +32,7 @@ export default function App() {
         <Nav visible={entered} />
         <main>
           <Hero play={entered} />
+          <Countdown />
           <Families />
           <Celebrations />
           <Gallery />

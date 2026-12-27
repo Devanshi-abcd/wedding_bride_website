@@ -1,7 +1,7 @@
 /**
  * Every word on the site lives here.
  *
- * TO ADD REAL PHOTOGRAPHS: drop the files into /public/gallery and replace the
+ * TO CHANGE THE PHOTOGRAPHS: drop the files into /public/gallery and replace the
  * entries in `gallery.items`. `width` / `height` are the image's pixel size
  * (they reserve space so the page never jumps while loading).
  */
@@ -16,8 +16,8 @@ export const wedding = {
     label: 'A Wedding Invitation',
     hint: 'Tap to open',
     scratchTitle: 'Two souls, one beautiful journey.',
-    scratchHint: 'Scratch the gold to reveal',
-    revealed: 'Save the date',
+    scratchHint: 'Scratch to unveil their eternal bond',
+    revealed: 'Days of beautiful chaos',
   },
 
   hero: {
@@ -25,13 +25,17 @@ export const wedding = {
     below: 'Invite you to celebrate their wedding',
   },
 
+  countdown: {
+    title: 'Counting down to Hast Melaap',
+    target: '2027-02-25T12:42:00+05:30', // India time
+  },
+
+  familiesTitle: 'Lovingly hosted by',
   families: [
     {
-      title: "Bride's Family",
       parents: ['Mr Ashwinkumar Haribhai Joshi', 'Mrs Ila Ashwinkumar Joshi'],
     },
     {
-      title: "Groom's Family",
       parents: ['Mr Hiteshkumar Keshavlal Upadhyay', 'Mrs Toral Hiteshkumar Upadhyay'],
     },
   ],
@@ -50,22 +54,23 @@ export const wedding = {
       label: 'Day Two',
       date: '25 February 2027',
       events: [
-        { id: 'hastmelaap', name: 'Hast Melaap', time: '11:30 AM' },
+        { id: 'jaanaagman', name: 'Jaan Aagman', time: '10:00 AM' },
+        { id: 'hastmelaap', name: 'Hast Melaap', time: '12:42 PM' },
         { id: 'vidaai', name: 'Vidaai', time: '3:30 PM' },
       ],
     },
   ],
 
   gallery: {
-    title: 'Painted Moments',
+    title: 'Captured with Love',
     items: [
-      { src: '/gallery/plate-pavilion.webp', width: 1200, height: 1152, alt: 'Illustration of a couple beneath a rose-covered palace pavilion' },
-      { src: '/gallery/plate-courtyard.webp', width: 760, height: 1520, alt: 'Illustration of brass lanterns and white roses in a courtyard' },
-      { src: '/gallery/plate-promenade.webp', width: 900, height: 1226, alt: 'Illustration of a couple walking arm in arm' },
-      { src: '/gallery/plate-lantern.webp', width: 720, height: 1210, alt: 'Illustration of a glowing lantern beneath a carved arch' },
-      { src: '/gallery/plate-lake.webp', width: 1000, height: 704, alt: 'Illustration of a lake palace at sunset' },
-      { src: '/gallery/plate-blossoms.webp', width: 760, height: 1552, alt: 'Illustration of a stone urn overflowing with blossoms' },
-      { src: '/gallery/plate-sunset.webp', width: 1200, height: 719, alt: 'Illustration of a couple watching the sun set over a lake' },
+      { src: '/gallery/temple-walk.webp', width: 900, height: 1600, alt: 'Riddhi and Kuldeep walking hand in hand in front of a temple' },
+      { src: '/gallery/fairy-lights.webp', width: 1600, height: 1065, alt: 'Riddhi and Kuldeep embracing beneath strings of lights' },
+      { src: '/gallery/sunset-silhouette.webp', width: 1600, height: 1065, alt: 'Riddhi and Kuldeep with their foreheads together at sunset' },
+      { src: '/gallery/garden-stroll.webp', width: 1065, height: 1600, alt: 'Riddhi and Kuldeep strolling hand in hand through a garden' },
+      { src: '/gallery/cafe.webp', width: 1600, height: 1065, alt: 'Riddhi and Kuldeep sitting together in a bright cafe' },
+      { src: '/gallery/holding-hands.webp', width: 1600, height: 1065, alt: 'Riddhi and Kuldeep holding hands beneath strings of lights' },
+      { src: '/gallery/beach-walk.webp', width: 1600, height: 1065, alt: 'Riddhi and Kuldeep walking along the beach at sunset' },
     ],
   },
 
@@ -78,7 +83,7 @@ export const wedding = {
   },
 
   homeAddress: {
-    title: "Bride's Address",
+    title: 'The Blessed Premise',
     text: '22-B, "SHIV DARSHAN", Mahakali Nagar, opposite Maruti Hospital, Mahuva - 364290',
   },
 

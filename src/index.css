@@ -154,6 +154,13 @@ body {
   100% { transform: translate3d(0, 112vh, 0) rotate(380deg); opacity: 0; }
 }
 
+/* ---------- countdown ---------- */
+.countdown { padding: 4rem 1.25rem 4.5rem; text-align: center; border-top: 1px solid #a8875040; }
+.countdown-units { display: grid; grid-template-columns: repeat(4, 1fr); max-width: 620px; margin: 1.8rem auto 0; }
+.countdown-unit + .countdown-unit { border-left: 1px solid #a8875066; }
+.countdown-value { display: block; font-family: var(--font-serif); font-size: clamp(2.5rem, 11vw, 4.5rem); line-height: 1; font-variant-numeric: lining-nums tabular-nums; color: var(--color-olive); }
+.countdown-label { display: block; margin-top: 0.6rem; font-family: var(--font-caps); font-size: clamp(0.66rem, 2.7vw, 0.9rem); letter-spacing: 0.08em; color: var(--color-brown); }
+
 /* ---------- families ---------- */
 .families { position: relative; overflow: hidden; border-top: 1px solid #a8875099; }
 .families::before { content: ''; position: absolute; z-index: 2; top: 4px; left: 0; right: 0; height: 1px; background: #a8875066; }
@@ -161,16 +168,17 @@ body {
 .families-canopy img { display: block; width: 100%; height: auto; }
 .families-ganesha { position: absolute; top: clamp(44px, 9.5vw, 120px); left: 0; right: 0; }
 .families-ganesha img { display: block; width: clamp(58px, 7.5vw, 104px); height: auto; margin: 0 auto; }
-.families-grid { position: relative; z-index: 1; display: grid; justify-items: center; gap: 2.2rem; max-width: 1050px; margin: -13vw auto 0; padding: 0 1.75rem; }
+.families-title { position: relative; z-index: 1; margin-top: -13vw; text-align: center; }
+.families-grid { position: relative; z-index: 1; display: grid; justify-items: center; gap: 2.2rem; max-width: 1050px; margin: 1.8rem auto 0; padding: 0 1.75rem; }
 .families-join { display: flex; flex-direction: column; align-items: center; gap: 0.6rem; }
 .families-courtyard { max-width: 1054px; margin: 2.5rem auto 0; }
 .families-courtyard img { display: block; width: 100%; height: auto; -webkit-mask-image: linear-gradient(#000 84%, transparent); mask-image: linear-gradient(#000 84%, transparent); }
 @media (min-width: 768px) {
   .families-canopy { width: 100%; margin: 0 auto; max-width: 1600px; }
-  .families-grid { grid-template-columns: 1fr auto 1fr; align-items: start; gap: 2.5rem; margin-top: -13vw; }
+  .families-grid { grid-template-columns: 1fr auto 1fr; align-items: center; gap: 2.5rem; }
   .families-courtyard { -webkit-mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); }
 }
-@media (min-width: 1024px) { .families-grid { margin-top: max(-18.5vw, -360px); } }
+@media (min-width: 1024px) { .families-title { margin-top: max(-18.5vw, -360px); } }
 
 /* ---------- celebrations ---------- */
 #celebrations { overflow-x: clip; }
@@ -182,6 +190,7 @@ body {
 .event { --accent: #8a6a35; }
 .event[data-event='haldi'] { --accent: #96691a; }
 .event[data-event='sangeet'] { --accent: #87525c; }
+.event[data-event='jaanaagman'] { --accent: #96602a; }
 .event[data-event='hastmelaap'] { --accent: #9b3a38; }
 .event[data-event='vidaai'] { --accent: #a15a55; }
 .event-node { width: 2.1rem; color: var(--accent); }

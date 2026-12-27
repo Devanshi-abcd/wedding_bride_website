@@ -11,6 +11,7 @@ export default function Families() {
     <section id="families" className="families" aria-label="Our families">
       <Reveal y={-26} className="families-canopy"><img src={canopy} alt="" width="1054" height="560" loading="lazy" /></Reveal>
       <Reveal className="families-ganesha"><img src={ganesha} alt="Ganesha motif" width="260" height="343" loading="lazy" /></Reveal>
+      <Reveal className="families-title"><h2 className="eyebrow">{wedding.familiesTitle}</h2></Reveal>
       <div className="families-grid">
         <Family {...bride} />
         <Reveal className="families-join" aria-hidden="true">
@@ -27,10 +28,9 @@ export default function Families() {
   );
 }
 
-function Family({ title, parents, delay = 0 }) {
+function Family({ parents, delay = 0 }) {
   return (
     <Reveal delay={delay} className="text-center">
-      <h2 className="eyebrow">{title}</h2>
       {parents.map((name) => (
         <p key={name} className="mt-4 text-balance font-serif text-[clamp(1.55rem,6.6vw,2.3rem)] leading-[1.15] text-olive">{name}</p>
       ))}

@@ -4,10 +4,11 @@ import Reveal from '../ui/Reveal.jsx';
 import mandap from '../../assets/art/event-mandap.webp';
 import haldi from '../../assets/art/event-haldi.webp';
 import sangeet from '../../assets/art/event-sangeet.webp';
+import jaanaagman from '../../assets/art/event-jaanaagman.webp';
 import hastmelaap from '../../assets/art/event-hastmelaap.webp';
 import vidaai from '../../assets/art/event-vidaai.webp';
 
-const art = { mandap, haldi, sangeet, hastmelaap, vidaai };
+const art = { mandap, haldi, sangeet, jaanaagman, hastmelaap, vidaai };
 
 export default function Celebrations() {
   return (
